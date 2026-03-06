@@ -17,8 +17,8 @@ namespace ConsoleApp06
             //入っていなければ「含んでいません」をコンソールに出力してください。
 
             string[] words = { "aaa", "bbb", "ccc", "ddd", "abc" };
-            words.Contains("aaa");
-            if (words.Length > 0)
+
+            if (words.Contains("aaa"))
             {
                 Console.WriteLine("「含んでいます」");
             }
@@ -39,15 +39,15 @@ namespace ConsoleApp06
             //・「1」で指定して1番目のデータを削除してください。
             //・リストの項目をすべてforeach文でコンソールに出力してください
 
-            List<string> bird = new List<string>();
-            bird.Add("crow");
-            bird.Add("sparrow");
-            bird.Add("swallow");
-            bird.Add("pigeon");
-            bird.Remove("sparrow");
-            bird.RemoveAt(1);
-                foreach (string birds in bird) {
-                Console.WriteLine(birds);
+            List<string> birds = new List<string>();
+            birds.Add("crow");
+            birds.Add("sparrow");
+            birds.Add("swallow");
+            birds.Add("pigeon");
+            birds.Remove("sparrow");
+            birds.RemoveAt(0);
+                foreach (string bird in birds) {
+                Console.WriteLine(bird);
             }
 
 
